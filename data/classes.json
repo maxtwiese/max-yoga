@@ -20,5 +20,13 @@
     "date": "Wed, Jan 13",
     "time": "4:00 PM – 5:00 PM",
     "location": "The Green Yogi TELEGRAPH"
+  },
+  {
+    "title": "[Assist] Yoga on the Labyrinth",
+    "date": "Tue, Jan 19",
+    "time": "6:15 PM – 7:30 PM",
+    "location": "Grace Cathedral",
+    "link": "https://gracecathedral.org/series/yoga/",
+    "linkLabel": "Info"
   }
 ]
